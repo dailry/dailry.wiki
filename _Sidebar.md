@@ -10,7 +10,7 @@
   <li><a href="팀-문화">브랜치 전략</a></li>
   <li>이슈 작성 가이드</li>
   <li>PR 작성 가이드</li>
-  <li>
+  <li> 코드컨벤션
     <ul>
       <li><a href="FE-코드컨벤션">FE 코드컨벤션</a></li>
       <li><a href="BE-코드컨벤션">BE 코드컨벤션</a></li>
