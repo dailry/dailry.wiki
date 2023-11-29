@@ -7,8 +7,8 @@ projects 칸반보드에서 `issue 생성` -> `feat/fe/#23`의 형태로 branch 
 - hotfix는 main에서 파서 main과 develop에 merge
 
 ## merge 전략
-- feature -> develop : squash and merge
-- develop -> main : merge commit
+- 기능 통합 : feature -> develop : squash and merge
+- 배포 준비 : develop -> main : merge commit
 
 ## 커밋 메세지
 - feat : 새로운 기능을 추가하는 경우
