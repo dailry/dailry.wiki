@@ -25,3 +25,10 @@
     <li>FE 사용 기술</li>
     <li>ㅇㅇ에 관한 문제와 해결</li>
   </ul>
+<h1> 같이 공부해요 </h1>
+  <ul>
+    <li><a href = "[FE]-testing-tool">[FE] testing tool</a></li>
+    <li>공부한 내용을</li>
+    <li>팀과</li>
+    <li>공유해보아요</li>
+  </ul>
