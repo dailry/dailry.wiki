@@ -1,5 +1,5 @@
 ## 작업 순서
-`issue 생성` -> `feat/fe/#23`의 형태로 branch 연결 -> 해당 branch에서 작업 후 `develop`으로 Pull Request -> 해당 파트원 모두의 승인을 받고 merge
+projects 칸반보드에서 `issue 생성` -> `feat/fe/#23`의 형태로 branch 연결 -> 해당 branch에서 작업 후 `develop`으로 Pull Request -> 해당 파트원 모두의 승인을 받고 merge
 
 ## 브랜치 전략
 - main, develop, feature, hotfix
