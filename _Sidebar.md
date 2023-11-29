@@ -8,11 +8,8 @@
 <h1> 팀 컨벤션 </h1>
   <ul>
   <li><a href="Git-컨벤션">Git 컨벤션</a></li>
-  <li> 코드컨벤션
-    <ul>
-      <li><a href="FE-코드컨벤션">FE 코드컨벤션</a></li>
-      <li><a href="BE-코드컨벤션">BE 코드컨벤션</a></li>
-    </ul>
+  <li><a href="FE-코드컨벤션">FE 코드컨벤션</a></li>
+  <li><a href="BE-코드컨벤션">BE 코드컨벤션</a></li>
   </li>
   </ul>
 <h1> 팀 문서 </h1>
