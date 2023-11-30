@@ -14,7 +14,7 @@
   </ul>
 <h2> 팀 문서 </h2>
   <ul>
-    <li><a href = "팀-문화">기능 명세</a></li>
+    <li><a href = "기능-명세">기능 명세</a></li>
     <li>API 명세</li>
     <li>ERD</li>
     <li>회의록</li>
