@@ -15,6 +15,9 @@ Button.stories.js
 - 상수 객체의 경우 객체명은 `SNAKE_CASE`로, `key`는 `camelCase`로 작성한다.
 ```JavaScript
 const LIMIT = 3
+const MAPPING = {
+  key: 'value',
+};
 ```
 ### 변수
 - 변수는 `camelCase`로 작성한다.
