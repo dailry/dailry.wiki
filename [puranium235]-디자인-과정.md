@@ -13,15 +13,18 @@
   - 다른 사이트의 사용방법과 일관성 있게
 ### 디자인 방향
 - 내가 생각한 초기 디자인
-  - 아날로그 감성의 종이, 스티커, 펜 등의 질감을 살리고 싶었다
-  - 중세풍의 금박, 가죽 디자인이나 산리오풍의 귀여움
+  - 아날로그 감성의 종이, 가죽, 펜 등의 질감을 살리고 싶었다
+  - 중세풍의 금박, 고풍스러운 디자인이나 산리오풍의 귀여움
 - 모리님이 주신 디자인 레퍼런스
   - [Arc Browser](https://arc.net/)
   - [Journey Cloud](https://journey.cloud/)
   - Arc같은 기본 디자인에 기능은 Journey cloud 참고
   - 내 생각보다 디지털, 네온 컨셉에 가까움 -> 내가 생각한 텍스쳐랑 안어울릴듯 그러나 구현은 더 쉬워보임
-  - 아크의 툴바가 특히 깔끔함
+  - 아크의 툴바가 특히 깔끔함  
 ![image](https://github.com/Da-ily/Da-ily/assets/63571947/02bc17ab-fc70-4b36-a888-9ee337321f45)
 ## 디자인 과정
 ### 와이어프레임
+![image](https://github.com/Da-ily/Da-ily/assets/63571947/cc988521-45e9-4e4e-a47e-623174014b2c)
+![image](https://github.com/Da-ily/Da-ily/assets/63571947/bfc7dab6-52a6-457e-92db-13dbeb52ab2e)
+![image](https://github.com/Da-ily/Da-ily/assets/63571947/17496e75-fa4f-4381-b72e-be8b8afa4f98)
 [Da-ily-wireframe.pdf](https://github.com/Da-ily/Da-ily/files/13526623/Da-ily-wireframe.pdf)
