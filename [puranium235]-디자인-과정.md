@@ -23,8 +23,12 @@
   - 아크의 툴바가 특히 깔끔함  
 ![image](https://github.com/Da-ily/Da-ily/assets/63571947/02bc17ab-fc70-4b36-a888-9ee337321f45)
 ## 디자인 과정
-### 와이어프레임
+### 와이어프레임 
+- [Da-ily-wireframe.pdf](https://github.com/Da-ily/Da-ily/files/13526623/Da-ily-wireframe.pdf)
+- 회원가입
 ![image](https://github.com/Da-ily/Da-ily/assets/63571947/cc988521-45e9-4e4e-a47e-623174014b2c)
+- 다일리
 ![image](https://github.com/Da-ily/Da-ily/assets/63571947/bfc7dab6-52a6-457e-92db-13dbeb52ab2e)
+- 커뮤니티
 ![image](https://github.com/Da-ily/Da-ily/assets/63571947/17496e75-fa4f-4381-b72e-be8b8afa4f98)
-[Da-ily-wireframe.pdf](https://github.com/Da-ily/Da-ily/files/13526623/Da-ily-wireframe.pdf)
+
