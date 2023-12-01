@@ -23,7 +23,7 @@
   <ul>
     <li><a href = "BE-사용-기술">BE 사용 기술</a></li>
     <li><a href = "FE-사용-기술">FE 사용 기술</a></li>
-    <li><a href = "[puranium235] 디자인 과정>[puranium235] 디자인 과정</a></li>
+    <li><a href = "[puranium235] 디자인 과정">[puranium235] 디자인 과정</a></li>
   </ul>
 <h2> 같이 공부해요 </h2>
   <ul>
