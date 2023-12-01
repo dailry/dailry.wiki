@@ -25,6 +25,9 @@
 ## 디자인 과정
 ### 와이어프레임 
 - [Da-ily-wireframe.pdf](https://github.com/Da-ily/Da-ily/files/13526623/Da-ily-wireframe.pdf)
+- 홈에 무엇을 넣을지 고민한다
+  - 건우님의 의견 : 로그인시 내 다일리, 비로그인시 소개 페이지
+- 관리자 기능 등 몇가지 안들어가있음
 - 회원가입
 ![image](https://github.com/Da-ily/Da-ily/assets/63571947/cc988521-45e9-4e4e-a47e-623174014b2c)
 - 다일리
