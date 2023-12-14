@@ -32,9 +32,10 @@
 {
   "loginId":"중복체크할 아이디"
 }
-```
 
 **[ Response]**
+```
+
 
 ### 닉네임 중복 여부(/member/check-nickname)
 
