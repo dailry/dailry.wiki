@@ -24,6 +24,10 @@
 ### Builder 패턴
 - 생성자 파라미터가 3개를 넘어가면 빌더패턴을 사용한다
 
+### 의존관계 주입
+- 프로덕션 코드에 @Autowired를사용하지 않는다.
+- @RequiredArgsConstructor와 멤버 변수에 private final 의존 관계 주입을 받는다 (생성자 주입)
+
 ### 코드 선언 순서
 
 ```java
