@@ -41,18 +41,6 @@ const rName = /.*/;
 ```JavaScript
 <MyComponent onNameChange={handleNameChange} />
 ```
-### styled-component 태그
-- 전체 영역: `Container`
-- 영역의 묶음: `{Name}Area`
-- 의미없는 태그: `<>`
-```html
-<Container>
-  <ContentsArea>
-    <Contents>...</Contents>
-    <Contents>...</Contents>
-  </ContentsArea>
-</Container>
-```
 ### 폴더
 - 기본 : `camelCase`
 - 컴포넌트 : `PascalCase`
