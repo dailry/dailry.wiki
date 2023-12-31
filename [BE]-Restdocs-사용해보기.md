@@ -97,8 +97,7 @@ HTML 파일을 생성하기 위해서는 Gradle로 빌드를 해주면 됩니다
 Spring RestDocs를 도입하기 위해서 build.gradle에 많은 내용이 추가되었는데요.
 (자세한 내용은 [여기](https://docs.spring.io/spring-restdocs/docs/current/reference/htmlsingle/#getting-started-build-configuration)에서 확인할 수 있습니다.)
 
-build.gradle에 추가된 스크립트를 살펴보면 test코드 실행 이후에 asciidoctor task가 수행됩니다. 
-이 때 HTML파일이 생성됩니다.
+build.gradle에 추가된 스크립트를 살펴보면 test코드 실행 이후에 asciidoctor task가 수행되는데, 이 때 HTML파일이 생성됩니다.
 
 ```gradle
 asciidoctor { 
