@@ -40,7 +40,7 @@ Restdocs는 이 정보를 이용해서 6가지 기본 스니펫을 생성합니�
 
 ![image](https://github.com/Da-ily/Da-ily/assets/129571789/db72e7a2-6aa1-4eea-9684-c09c345b61a8)
 
-하지만 이 두 가지 스니펫 만으로는 입력데이터의 설명이나, 필수여부 등을 표시하지 못하는데요. <br>
+하지만 이 두 가지 스니펫 만으로는 입력 데이터의 설명이나, 타입 정보, 필수 여부 등을 표시하지 못하는데요. <br>
 그래서 아래와 같이 테스트 코드를 작성해서 request-fields.adoc, response-fields.adoc 스니펫을 만들어 줍시다.
 
 ```java
@@ -79,7 +79,8 @@ Restdocs는 이 정보를 이용해서 6가지 기본 스니펫을 생성합니�
 ## 2. AsciiDoctor파일 작성하기
 
 이제 src/docs/asciidoc 폴더에서 .adoc 파일을 작성합니다. <br>
-이 부분은 사실 생성된 스니펫들을 include 해주는 작업이 대부분이라 쉽습니다.
+이 부분은 사실 생성된 스니펫들을 include 해주는 작업이 대부분이라 쉽습니다. <br>
+**인텔리제이에서 asciidoc 작성을 편하게 해주는 플러그인이 있다고 설치하라고 하는데, 설치하면 훨씬 편합니다. preview가 가능합니다.**
 
 예시
 
@@ -134,7 +135,7 @@ build 폴더를 완전히 지우고 resources/static 경로의 폴더를 모두 
 
 # Custom 요소들
 
-### 스니펫 커스텀
+## 스니펫 커스텀
 test/resources/org/springframework/restdocs/templates 경로에 가서 스니펫을 커스텀 할 수 있습니다.
 
 예시
@@ -158,7 +159,7 @@ test/resources/org/springframework/restdocs/templates 경로에 가서 스니펫
 [Spring Rest Docs 적용](https://techblog.woowahan.com/2597/)
 [Spring REST Docs에 날개를](https://techblog.woowahan.com/2678/)
 
-### 요청, 응답값 전처리하기
+## 요청, 응답값 전처리하기
 
 http-request.adoc 스니펫이랑 http-response.adoc 스니펫은 한 번 전처리를 해주지 않고 그대로 출력하면 정말 지저분한데요
 해당 작업을 testutil/document/RestDocsUtil 클래스에서 수행했습니다.
@@ -166,3 +167,59 @@ http-request.adoc 스니펫이랑 http-response.adoc 스니펫은 한 번 전처
 전 처리 하기 이전의 http-response 스니펫 <br>
 
 ![image](https://github.com/Da-ily/Da-ily/assets/129571789/2541c517-0eb5-448b-93d7-fa1e3b4d8b85)
+
+
+RestDocsUtil 클래스에 가면 customRequestPreprocessor()메서드와 customResponsePreprocessor()메서드가 있습니다. <br>
+메서드 내용을 보면 알 수 있듯이 필요 없는 헤더를 제거해주는 전처리 메서드입니다.
+
+```java
+    // 이런식으로 필요없는 헤더들은 지워줍니다.
+    private static OperationResponsePreprocessor customResponsePreprocessor() {
+        return preprocessResponse(modifyHeaders().remove("Vary")
+                        .remove("Content-Length")
+                        .remove("X-Content-Type-Options")
+                        .remove("X-XSS-Protection")
+                        .remove("Cache-Control")
+                        .remove("Pragma")
+                        .remove("Expires")
+                        .remove("X-Frame-Options"),
+                prettyPrint()); // json을 예쁘게 출력해줌
+    }
+```
+<br>
+그리고 원래는 다음과 같이 document메서드 안에 전처리 함수를 넣어야 하는데요. <br>
+
+```java
+        joinActions.andDo(MockMvcRestDocumentation.document("회원가입",
+                customRequestPreprocessor(),
+                customResponsePreprocessor(),
+                requestFields(
+                        fieldWithPath("username").type(STRING).description("아이디"),
+                        fieldWithPath("password").type(STRING).description("비밀번호"),
+                        fieldWithPath("nickname").type(STRING).description("닉네임").optional()
+                ),
+                responseFields(
+                        fieldWithPath("id").type(NUMBER).description("회원 식별 id"),
+                        fieldWithPath("username").type(STRING).description("아이디"),
+                        fieldWithPath("nickname").type(STRING).description("닉네임"),
+                        fieldWithPath("email").type(STRING).description("이메일").optional()
+                )
+        ));
+```
+
+Restdocs 작업을 할 때 마다 이것을 계속 넣어주는 것도 불편하다고 생각되어 RestDocsUtil 클래스에 document 메서드를 만들었습니다. <br>
+기존의 document 메서드를 한번 wrapping하고, 전처리 함수를 넣어줍니다.
+
+
+```
+    public static RestDocumentationResultHandler document(String identifier, Snippet... snippets) {
+        return MockMvcRestDocumentation.document(
+                identifier,
+                customRequestPreprocessor(),
+                customResponsePreprocessor(),
+                snippets);
+    }
+```
+
+**앞으로 Restdocs 코드 작성하실 때에는 MockMvcRestDocument.document가 위의 메서드를 사용해 주세요!!**
+
