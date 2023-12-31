@@ -155,7 +155,7 @@ test/resources/org/springframework/restdocs/templates 경로에 가서 스니펫
 머스타치 문법이라는데 정말 어지럽네요.. 해당 템플릿은 [여기](https://github.com/hojinDev/restdocs-sample) 에서 가져왔습니다. <br>
 정말 감사드립니다 귀인분.. 아래 테코블로그의 작성자이십니다. 
 
-[Spring Rest Docs 적용](https://techblog.woowahan.com/2597/)
+[Spring Rest Docs 적용](https://techblog.woowahan.com/2597/) <br>
 [Spring REST Docs에 날개를](https://techblog.woowahan.com/2678/)
 
 ## 요청, 응답값 전처리하기
