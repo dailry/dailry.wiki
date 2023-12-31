@@ -22,7 +22,7 @@
 ## 1. 스니펫 생성하기
 
 <br>
-보통 컨트롤러 계층에서 mockMvc를 이용해 테스트코드를 작성하면 Http 요청에 관한 정보들(API Endpoint, 요청데이터)을 넣는데요. <br>
+보통 컨트롤러 계층에서 mockMvc를 이용해 테스트코드를 작성하면 Http 요청에 관한 정보들(API Endpoint, 요청데이터)을 넣는데요.
 Restdocs는 이 정보를 이용해서 6가지 기본 스니펫을 생성합니다. <br>
 
 ![image](https://github.com/Da-ily/Da-ily/assets/129571789/70482cb9-90d6-4762-b6d5-1391ff41c8cc)
