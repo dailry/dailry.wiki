@@ -28,7 +28,7 @@
 <h2> 같이 공부해요 </h2>
   <ul>
     <li><a href = "[FE]-testing-tool">[FE] testing tool</a></li>
-    <li><a href = "[BE] Restdocs 사용법">[BE] Restdocs 사용법</a></li>
+    <li><a href = "[BE] Restdocs 사용해보기">[BE] Restdocs 사용해보기</a></li>
     <li>팀과</li>
     <li>공유해보아요</li>
   </ul>
