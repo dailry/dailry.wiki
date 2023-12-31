@@ -206,7 +206,7 @@ RestDocsUtil 클래스에 가면 customRequestPreprocessor()메서드와 customR
         ));
 ```
 
-Restdocs 작업을 할 때 마다 이것을 계속 넣어주는 것도 불편하다고 생각되어 RestDocsUtil 클래스에 document 메서드를 만들었습니다. <br>
+Restdocs 작업을 할 때 마다 이것을 계속 넣어주는 것도 불편하다고 생각되어 RestDocsUtil 클래스에 document 메서드를 만들었습니다.
 기존의 document 메서드를 한번 wrapping하고, 전처리 함수를 넣어줍니다.
 
 
@@ -222,3 +222,49 @@ Restdocs 작업을 할 때 마다 이것을 계속 넣어주는 것도 불편하
 
 **앞으로 Restdocs 코드 작성하실 때에는 MockMvcRestDocument.document가 위의 메서드를 사용해 주세요!!**
 
+
+## csrf
+
+스프링 시큐리티 때문에 컨트롤러에서 mockMvc테스트를 할 때마다, .with(csrf())를 넣어줬어야 했는데요 <br>
+
+예시
+
+```java
+        ResultActions joinActions = mockMvc.perform(post("/api/member/join")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(objectMapper.writeValueAsString(joinDTO))
+                .with(csrf())
+        );
+```
+
+이렇게 작성하면 아래와 같이 http-request 스니펫에 임의의 csrf토큰 정보가 들어갑니다.
+
+![image](https://github.com/Da-ily/Da-ily/assets/129571789/0bcefe06-b3f4-4973-b669-769f484a6426)
+
+저 csrf 토큰 때문에 굉장히 지저분해지는 것을 알 수 있는데요.
+
+이것을 지우기 위해서 csrf토큰을 쿼리 파라미터 형식이 아닌 header에 넣어주도록 했습니다. 
+
+```java
+        ResultActions joinActions = mockMvc.perform(post("/api/member/join")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(objectMapper.writeValueAsString(joinDTO))
+                .with(csrf().asHeader())                       // 요부분
+        );
+```
+
+이렇게 헤더에 넣었으면, request를 전처리 할 때 삭제해주면 됩니다. 
+```java
+    public static OperationRequestPreprocessor customRequestPreprocessor() {
+        return preprocessRequest(
+                modifyHeaders()
+                        .remove("Content-Length")
+                        .remove("X-CSRF-TOKEN") //csrf 헤더 삭제하기
+                        .remove("Host"),
+                prettyPrint());
+    }
+```
+
+
+
+**결론 : 앞으로 .with(csrf().asHeader())로 작성해 주세요!!**
