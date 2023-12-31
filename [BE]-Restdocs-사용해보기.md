@@ -210,7 +210,7 @@ Restdocs 작업을 할 때 마다 이것을 계속 넣어주는 것도 불편하
 기존의 document 메서드를 한번 wrapping하고, 전처리 함수를 넣어줍니다.
 
 
-```
+```java
     public static RestDocumentationResultHandler document(String identifier, Snippet... snippets) {
         return MockMvcRestDocumentation.document(
                 identifier,
