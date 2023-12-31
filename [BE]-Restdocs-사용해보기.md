@@ -220,7 +220,7 @@ Restdocs 작업을 할 때 마다 이것을 계속 넣어주는 것도 불편하
     }
 ```
 
-**앞으로 Restdocs 코드 작성하실 때에는 MockMvcRestDocument.document가 위의 메서드를 사용해 주세요!!**
+**앞으로 Restdocs 코드 작성하실 때에는 기존의 MockMvcRestDocument.document가 아닌 위의 메서드를 사용해 주세요!!**
 
 
 ## csrf
