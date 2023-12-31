@@ -190,8 +190,8 @@ RestDocsUtil 클래스에 가면 customRequestPreprocessor()메서드와 customR
 
 ```java
         joinActions.andDo(MockMvcRestDocumentation.document("회원가입",
-                customRequestPreprocessor(),
-                customResponsePreprocessor(),
+                customRequestPreprocessor(), // 이렇게 넣어야 해요
+                customResponsePreprocessor(),// 이렇게 넣어야 해요 
                 requestFields(
                         fieldWithPath("username").type(STRING).description("아이디"),
                         fieldWithPath("password").type(STRING).description("비밀번호"),
