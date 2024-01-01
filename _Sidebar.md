@@ -25,10 +25,26 @@
     <li><a href = "FE-사용-기술">FE 사용 기술</a></li>
     <li>[FE] 리액트로 그림판 구현하기</li>
   </ul>
-<h2> 같이 공부해요 </h2>
+<h2> 같이 공부해요 [공통]</h2>
   <ul>
     <li><a href = "[FE]-testing-tool">[FE] testing tool</a></li>
     <li><a href = "[BE] Restdocs 사용해보기">[BE] Restdocs 사용해보기</a></li>
     <li>팀과</li>
     <li>공유해보아요</li>
   </ul>
+<h2> 같이 공부해요 [FE]</h2>
+  <ul>
+    <li><a href = "[FE]-testing-tool">[FE] testing tool</a></li>
+    <li><a href = "[BE] Restdocs 사용해보기">[BE] Restdocs 사용해보기</a></li>
+    <li>팀과</li>
+    <li>공유해보아요</li>
+  </ul>
+<h2> 같이 공부해요 [BE]</h2>
+  <ul>
+    <li><a href = "[FE]-testing-tool">[FE] testing tool</a></li>
+    <li><a href = "[BE] Restdocs 사용해보기">[BE] Restdocs 사용해보기</a></li>
+    <li>팀과</li>
+    <li>공유해보아요</li>
+  </ul>
+
+
