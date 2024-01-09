@@ -16,7 +16,7 @@
   <ul>
     <li><a href = "기능-명세">기능 명세</a></li>
     <li><a href = "API-명세">API 명세</li>
-    <li>ERD</li>
+    <li><a href = "ERD">ERD</li>
     <li>회의록</li>
   </ul>
 <h2> 사용 기술 및 트러블슈팅 </h2>
