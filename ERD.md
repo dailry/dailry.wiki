@@ -23,14 +23,14 @@ Table daily {
 }
 
 Table page {
-  pageId bigint [primary key]
+  id bigint [primary key]
   dailyID bigint [ref: > daily.id]
   background varchar(255)
   pageData JSON
 }
 
 Table post {
-  postID bingint [primary key]
+  id bingint [primary key]
   memberId bigint [ref: > member.id]
   content text
   imageURL varchar(255)
@@ -38,16 +38,16 @@ Table post {
 }
 
 Table like {
-  likeID bingint [primary key]
+  id bingint [primary key]
   memberId bigint [ref: > member.id]
-  postID bigint [ref: > post.postID]
+  postID bigint [ref: > post.id]
   likeDate datetime(6)
 }
 
 Table comment {
-  commentID bingint [primary key]
+  id bingint [primary key]
   memberId bigint [ref: > member.id]
-  postID bigint [ref: > post.postID]
+  postID bigint [ref: > post.id]
   content text
   likeDate datetime(6)
 }
