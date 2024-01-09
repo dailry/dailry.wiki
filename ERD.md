@@ -1,4 +1,4 @@
-![Untitled (4)](https://github.com/Da-ily/Da-ily/assets/43875264/3a0850be-6134-41f1-b2e4-b1411435d52f)
+![dailryERD](https://github.com/Da-ily/dailry/assets/43875264/7adbeeab-f586-49de-b2f1-f366416de8b0)
 
 ```
 // Use DBML to define your database structure
@@ -17,14 +17,14 @@ Table member {
   updatedDate datetime(6)
 }
 
-Table daily {
+Table dailry {
   id bigint [primary key]
   memberId bigint [ref: > member.id]
 }
 
 Table page {
   id bigint [primary key]
-  dailyID bigint [ref: > daily.id]
+  dailryID bigint [ref: > dailry.id]
   background varchar(255)
   pageData JSON
 }
@@ -46,10 +46,9 @@ Table like {
 
 Table comment {
   id bingint [primary key]
+    postID bigint [ref: > post.id]
   memberId bigint [ref: > member.id]
-  postID bigint [ref: > post.id]
   content text
   likeDate datetime(6)
 }
-
 ```
