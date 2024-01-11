@@ -1,4 +1,4 @@
-<h2><a href = "Home"> 다일리  </h2>
+<h1><a href = "Home"> 다일리  </h1>
   <ul>
     <li><a href = "팀-문화">👨‍👩‍👧‍👧팀 문화</a></li>
     <li>팀 소개</li>
