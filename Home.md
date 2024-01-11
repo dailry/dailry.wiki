@@ -1,1 +1,1 @@
-Welcome to the Da-ily wiki!
+# 다일리 Wiki
