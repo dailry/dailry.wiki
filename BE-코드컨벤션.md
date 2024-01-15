@@ -26,9 +26,14 @@
 ### Builder 패턴
 - 생성자 파라미터가 3개를 넘어가면 빌더패턴을 사용한다
 
+## 스프링 관련
+
 ### 의존관계 주입
 - 프로덕션 코드에 @Autowired를사용하지 않는다.
 - @RequiredArgsConstructor와 멤버 변수에 private final 을추가해서 의존 관계 주입을 받는다 (생성자 주입)
+
+### Controller
+- 반환하고 싶은 상태 코드가 200일 경우에는 ResponseEntity나, @ResponseStatus와 같은 상태코드 지정 정보를 생략한다.
 
 ### 코드 선언 순서
 
