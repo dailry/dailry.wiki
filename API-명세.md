@@ -1,1 +1,1 @@
-### [API명세](http://3.39.121.23/docs/api-document.html) << 클릭
+### [API명세](https://api.da-ily.site/docs/api-document.html) << 클릭
