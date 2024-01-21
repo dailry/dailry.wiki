@@ -36,8 +36,8 @@
   </ul>
 <h2> 같이 공부해요 [BE]</h2>
   <ul>
-    <li><a href = "[BE] Restdocs 사용해보기">[BE] Restdocs 사용해보기</a></li>
-    <li>팀과</li>
+    <li><a href = "Restdocs 사용해보기">Restdocs 사용해보기</a></li>
+    <li><a href = "[BE] Mockito ArgumentCaptor 사용해보기"</li>
     <li>공유해보아요</li>
   </ul>
 
