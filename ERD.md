@@ -1,4 +1,6 @@
-![dailryERD)](https://github.com/dailry/dailry/assets/43875264/365dcc96-093b-48b2-bfcb-0653a036fc20)
+![dailryERD](https://github.com/dailry/dailry/assets/43875264/4a706d1f-87b2-49e0-abd4-82be21f045da)
+
+
 
 
 ```
@@ -12,46 +14,52 @@ Table member {
   nickname varchar(255)
   email varchar(255)
   role enum('ROLE_MEMBER', 'ROLE_ADMIN')
-  socialId varchar(255)
-  SocialType enum('GOOGLE', 'KAKAO')
-  createdDate datetime(6)
-  updatedDate datetime(6)
+  social_id varchar(255)
+  social_type enum('GOOGLE', 'KAKAO')
+  created_time datetime(6)
+  updated_time datetime(6)
 }
 
 Table dailry {
   id bigint [primary key]
-  memberId bigint [ref: > member.id]
+  member_id bigint [ref: > member.id]
   title varchar(255)
-  createdDate datetime(6)
+  created_time datetime(6)
+  updated_time datetime(6)
 }
 
 Table page {
   id bigint [primary key]
-  dailryID bigint [ref: > dailry.id]
+  dailry_id bigint [ref: > dailry.id]
   background varchar(255)
-  createdDate datetime(6)
   pageData JSON
+  created_time datetime(6)
+  updated_time datetime(6)
 }
 
 Table post {
   id bingint [primary key]
-  memberId bigint [ref: > member.id]
+  member_id bigint [ref: > member.id]
   content text
-  imageURL varchar(255)
-  createdDate datetime(6)
+  page_image varchar(255)
+  created_time datetime(6)
+  updated_time datetime(6)
 }
 
-Table like {
+Table postlike {
   id bingint [primary key]
-  memberId bigint [ref: > member.id]
-  postID bigint [ref: > post.id]
+  member_id bigint [ref: > member.id]
+  post_id bigint [ref: > post.id]
+  created_time datetime(6)
+  updated_time datetime(6)
 }
 
-Table comment {
+Table postcomment {
   id bingint [primary key]
-  postID bigint [ref: > post.id]
-  memberId bigint [ref: > member.id]
+  post_id bigint [ref: > post.id]
+  member_id bigint [ref: > member.id]
   content text
-  createdDate datetime(6)
+  created_time datetime(6)
+  updated_time datetime(6)
 }
 ```
