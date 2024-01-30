@@ -1,4 +1,5 @@
 ![dailryERD](https://github.com/dailry/dailry/assets/43875264/4a706d1f-87b2-49e0-abd4-82be21f045da)
+![image](https://github.com/dailry/dailry/assets/129571789/0b697470-4ab5-4bc6-9333-a47fbe67261d)
 
 
 
@@ -32,7 +33,7 @@ Table page {
   id bigint [primary key]
   dailry_id bigint [ref: > dailry.id]
   background varchar(255)
-  pageData JSON
+  elements JSON
   created_time datetime(6)
   updated_time datetime(6)
 }
@@ -59,6 +60,21 @@ Table postcomment {
   post_id bigint [ref: > post.id]
   member_id bigint [ref: > member.id]
   content text
+  created_time datetime(6)
+  updated_time datetime(6)
+}
+
+Table posthashtag {
+  id bigint [primary key]
+  post_id bigint [ref: > post.id]
+  hashtag_id bigint [ref: > hashtag.id]
+  created_time datetime(6)
+  updated_time datetime(6)
+}
+
+Table hashtag {
+  id bigint [primary key]
+  tag_name varchar(255)
   created_time datetime(6)
   updated_time datetime(6)
 }
