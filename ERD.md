@@ -1,4 +1,3 @@
-![dailryERD](https://github.com/dailry/dailry/assets/43875264/4a706d1f-87b2-49e0-abd4-82be21f045da)
 ![image](https://github.com/dailry/dailry/assets/129571789/0b697470-4ab5-4bc6-9333-a47fbe67261d)
 
 
