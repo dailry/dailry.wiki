@@ -14,7 +14,7 @@
 <h2> 팀 문서 </h2>
   <ul>
     <li><a href = "기능-명세">기능 명세</a></li>
-    <li><a href = "API-명세">API 명세</li>
+    <li><a href = "https://api.da-ily.site/docs/api-document.html">API 명세</li>
     <li><a href = "ERD">ERD</li>
     <li>회의록</li>
   </ul>
