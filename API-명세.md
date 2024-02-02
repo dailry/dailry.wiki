@@ -1,1 +1,0 @@
-### [API명세](https://api.da-ily.site/docs/api-document.html) << 클릭
