@@ -2,8 +2,8 @@
 
 ## java 17
 
-- 가장 큰 이유는 Spring boot 3.0 부터는 java 17 이상 지원이 가능함.
-- 17 이상 버전 중 LTS 버전인 java 17 사용
+- 가장 큰 이유는 Spring boot 3.0 부터는 java 17 이상 지원이 가능.
+- 17 이상 버전 중 LTS 버전인 java 17 사용.
 
 ## Spring boot 3.2.0
 
