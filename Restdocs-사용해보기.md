@@ -1,4 +1,4 @@
-보통 문서화를 위해 Swagger와 restdocs 중에 많이 고민을 하는데요. 다음과 같은 이유로 저희는 Restdocs 를 선택했습니다.
+문서화를 위해 Swagger와 restdocs 중에 많이 고민을 했는데요. 다음과 같은 이유로 저희는 Restdocs 를 선택했습니다.
 
 1. Restdocs를 이용하면 온전하게 테스트가 된 API만 문서화할 수 있다는 장점이 있습니다. <br> 
 2. Controller에 작성한 어노테이션으로 문서화를 하는 Swagger 와는 달리 Restdocs는 테스트 패키지에서 작성한 코드를 바탕으로 문서화를 하기 때문에 운영 코드에 침투 당할 일이 없습니다. 
