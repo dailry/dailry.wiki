@@ -23,7 +23,7 @@
 - 전체적인 비즈니스 로직들이 RDB가 적합하다고 판단
 - 단 비정형데이터인 다이어리 페이지의 Component 요소들을 저장하는 것은 MongoDB가 고려되었음.
    
-   - 결과적으론 Mysql의 Json 으로 대체
+   - 결과적으론 Mysql의 Json 타입으로 대체
    - 다이어리 페이지의 Component 요소들은 단건으로만 조회/수정을 하므로 Mysql의 Json 타입을 사용해도 성능 문제는 없을 것이라 판단
    - [다이어리 페이지 예시데이터 참고](https://github.com/dailry/dailry/issues/153)
 
