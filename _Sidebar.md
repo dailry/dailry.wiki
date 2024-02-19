@@ -17,7 +17,7 @@
     <li><a href = "https://api.da-ily.site/docs/api-document.html">API 명세</li>
     <li><a href = "ERD">ERD</li>
     <li><a href = "인프라">인프라 구조</a></li>
-    <li><a href = "백엔드-CI/CD">백엔드CI/CD</a></li>
+    <li><a href = "백엔드CI/CD">백엔드CI/CD</a></li>
   </ul>
 <h2> 사용 기술 및 트러블슈팅 </h2>
   <ul>
