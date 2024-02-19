@@ -39,6 +39,7 @@
 <h2> 같이 공부해요 [BE]</h2>
   <ul>
     <li><a href = "Restdocs 사용해보기">Restdocs 사용해보기</a></li>
+    <li><a href = "JPA 연관관계 맵핑 알아보기"</a>JPA 연관관계 맵핑 알아보기</li>
     <li><a href = "JPA N+1문제 해결해보기"</a>JPA N+1문제 해결해보기</li>
     <li>공유해보아요</li>
   </ul>
