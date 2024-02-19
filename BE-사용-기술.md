@@ -72,6 +72,12 @@
 - 테스트 코드에서 문서화를 하다 보니, Swagger와는 다르게 메인 코드에 침투 당할 일이 없음.
 - Swagger와 Restdocs 를 같이 사용하기도 하는데, Swagger 보다는 Restdocs를 사용했을 때 Swagger + Restdocs 조합으로 넘어가기가 더 수월해 보임.
 
+## flyway
+
+- DB 형상 관리를 위한 도구로 사용
+- 초기 개발 단계에서는 JPA의 ddl-auto : Create 를 이용해서 개발해왔지만, 계속해서 사용할 수는 없었음.
+- dev서버와, prod서버 두 곳을 운영하면서 일괄적으로 변경된 스키마를 반영할 수 있는 도구가 필요했음.
+
 # 기타 
 
 ## SMTP 서비스
