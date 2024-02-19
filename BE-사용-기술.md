@@ -36,7 +36,7 @@
 - CSRF토큰?
 ## Redis
 
-## Restdocs
+## Spring Restdocs
 
 - 온전하게 테스트가 된 API만 문서화할 수 있음
 - 테스트 코드에서 문서화를 하다 보니, Swagger와는 다르게 메인 코드에 침투 당할 일이 없음.
