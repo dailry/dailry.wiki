@@ -19,6 +19,11 @@
 
 ## Mysql
 
+- RDB중 팀원 모두 사용 경험이 있어서 수월한 개발이 가능한 Mysql 채택
+- 전체적인 비즈니스 로직들이 RDB가 적합하다고 판단
+- 단 비정형데이터인 다이어리 페이지의 Component 요소들([예시 데이터 참고](https://github.com/dailry/dailry/issues/153))을 저장하기엔 MongoDB와 같은 Nosql이나 더 적합했음. 
+- 하지만 Mysql Json 
+
 ## H2 database
 
 - 테스트 데이터베이스로 사용. 
@@ -28,7 +33,7 @@
 
 - 권한 관리가 수월하다. 사용자 ROLE에 따라서 API 엔드포인트에서 요청을 처리할지 말지 필터링 할 수 있다.
 
-- 필터에서 인증을 마치고, Security Context에 사용자 정보를 넣어주면 @AuthenticationPrincipal 어노테이션으로 컨트롤러에서 간단하게 꺼내 쓸 수 있다.
+- 필터에서 인증을 마치고, `Security Contex`t에 사용자 정보를 넣어주면 `@AuthenticationPrincipal` 어노테이션으로 컨트롤러에서 간단하게 꺼내 쓸 수 있다.
 
 - OAuth2.0 소셜 로그인 절차를 간단하게 처리할 수 있음.
 
