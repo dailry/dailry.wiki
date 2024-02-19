@@ -8,12 +8,6 @@
 
 ## h2
 
-## Lombok
-
-## AWS S3
-
-## CloudFront
-
 ## Github Action
 
 ## SpringSecurity
