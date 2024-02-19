@@ -1,5 +1,7 @@
 # 사용 기술 및 선정 이유
 
+어플리케이션 레벨에서 사용된 기술들을 기술합니다. 인프라 관련해서는 [여기](https://github.com/dailry/dailry/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC%20%EA%B5%AC%EC%A1%B0)를 참고해 주세요
+
 ## java 17
 
 - 가장 큰 이유는 Spring boot 3.0 부터는 java 17 이상 지원이 가능.
