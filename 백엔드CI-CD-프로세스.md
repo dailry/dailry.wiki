@@ -1,5 +1,3 @@
-# 백엔드 배포 프로세스
-
 ## GithubAction
 
 다일리는 CI/CD 도구로 깃허브액션을 사용합니다. [(워크플로우 확인하기)](https://github.com/dailry/dailry/blob/develop/.github/workflows/backend-dev-cicd.yml)
