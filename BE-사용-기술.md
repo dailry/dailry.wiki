@@ -21,7 +21,7 @@
 
 ## SpringSecurity
 
-- 권한 관리가 수월하다. 사용자 ROLE에 따라서 API 엔드포인트에서 요청을 처리할지 말지 간단하게 필터링 할 수 있다.
+- 권한 관리가 수월하다. 사용자 ROLE에 따라서 API 엔드포인트에서 요청을 처리할지 Forbidden 을 내려줄지 필터링 할 수 있다.
 
 - 필터에서 인증을 마치고, Security Context에 사용자 정보를 넣어주면 @AuthenticationPrincipal 어노테이션으로 컨트롤러에서 간단하게 꺼내 쓸 수 있다.
 
