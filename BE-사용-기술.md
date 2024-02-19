@@ -21,10 +21,12 @@
 
 - RDB중 팀원 모두 사용 경험이 있어서 수월한 개발이 가능한 Mysql 채택
 - 전체적인 비즈니스 로직들이 RDB가 적합하다고 판단
-- 단 비정형데이터인 다이어리 페이지의 Component 요소들을 저장하기엔 MongoDB와 같은 Nosql이 더 적합했음. 
+- 단 비정형데이터인 다이어리 페이지의 Component 요소들을 저장하기엔 Json 으로 저장하는 MongoDB가 고려되었음.
+   
+   - 결과적으론 Mysql의 Json 으로 대체
+   - 다이어리 페이지의 Component 요소들은 단건으로만 조회/수정을 하므로 Mysql의 Json 타입을 사용해도 성능 문제는 없을 것이라 판단
+   - [다이어리 페이지 예시데이터 참고](https://github.com/dailry/dailry/issues/153)
 
-   - 하지만 결국 다이어리 페이지의 Component 요소들은 단건으로만 조회/수정을 하므로 Mysql의 Json 타입을 사용해도 문제 없다고 판단
-   - [예시 데이터 참고](https://github.com/dailry/dailry/issues/153)
 ## H2 database
 
 - 테스트 데이터베이스로 사용. 
