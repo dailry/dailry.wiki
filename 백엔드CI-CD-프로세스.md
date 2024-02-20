@@ -20,11 +20,11 @@
 
 간단하고 **저렴하게** 무중단 배포를 하기 위해 nginx를 사용해서 블루 그린 배포를 구현했습니다.
 
-![image](https://github.com/dailry/backend-deploy/assets/129571789/8536e301-3a9d-4619-95dd-86bc4d9f2153)
+![image](https://github.com/dailry/dailry/assets/129571789/5ac2c951-96b0-4eaf-b184-8552fe5d4f5f)
 
-![image](https://github.com/dailry/backend-deploy/assets/129571789/beeaa418-e537-42e0-8f01-0117d51a2ec0)
+![image](https://github.com/dailry/dailry/assets/129571789/516eec83-6ade-4e91-b5f7-43a2ec40cae0)
 
-![image](https://github.com/dailry/backend-deploy/assets/129571789/756c8ccb-eea9-48a2-a521-5b364f408732)
+![image](https://github.com/dailry/dailry/assets/129571789/371c15be-d47a-417f-b29e-f97dd9d3f8fb)
 
 무중단 배포는 위의 그림과 같이 진행이 됩니다. 정리하면 아래와 같습니다.
 
