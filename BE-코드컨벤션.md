@@ -50,7 +50,7 @@ public class example{
 - @RequiredArgsConstructor와 멤버 변수에 private final 을추가해서 의존 관계 주입을 받는다 (생성자 주입)
 
 ### Controller
-- 반환하고 싶은 상태 코드가 200일 경우에는 ResponseEntity나, @ResponseStatus에 상태코드 지정 정보를 생략해도 좋다.
+- 반환하고 싶은 상태 코드가 200일 경우에는 상태코드 지정 정보를 생략한다.
 
 
 
