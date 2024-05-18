@@ -4,11 +4,11 @@
 
 깃허브액션 워크플로우에서는 다음과 일들이 이루어 집니다. 
 
-1. jar 파일 빌드
-2. jar 파일으로 도커 이미지를 빌드하고 도커 허브에 push
-3. self-hosted runner로 EC2 인스턴스에 접근해서 배포 스크립트 (deploy.sh) 실행
+1. `jar` 파일 빌드
+2. `jar` 파일으로 도커 이미지를 빌드하고 도커 허브에 push
+3. self-hosted runner로 EC2 인스턴스에 접근해서 배포 스크립트 (`deploy.sh`) 실행
 
-도커 허브에 푸쉬한 이미지는 private repository에 저장되며, 태그를 이용해서 dev버전과 prod버전을 구분합니다. 
+도커 허브에 푸쉬한 이미지는 private repository에 저장되며, 태그를 이용해서 `dev`버전과 `prod`버전을 구분합니다. 
 
 이 외에 태그에는 해당 이미지 버전을 구분하기 쉽도록 timestamp 값을 추가해서 관리합니다.
 
@@ -18,7 +18,7 @@
 
 ## 무중단 배포와 nginx
 
-간단하고 **저렴하게** 무중단 배포를 하기 위해 nginx를 사용해서 블루 그린 배포를 구현했습니다.
+간단하고 **저렴하게** 무중단 배포를 하기 위해 `nginx`를 사용해서 블루 그린 배포를 구현했습니다.
 
 ![image](https://github.com/dailry/dailry/assets/129571789/5ac2c951-96b0-4eaf-b184-8552fe5d4f5f)
 
