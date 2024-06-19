@@ -1,8 +1,6 @@
 # 다일리(ReadMe)
 
-### ReadMe에 뭐넣을지 아이디어 적어주세요!!
-
-## 팀원
+## 팀원 소개
 Frontend|Frontend|Backend|Backend
 |:---:|:---:|:---:|:---:|
 <img src="https://github.com/puranium235.png" width="150" height="150">|<img src="https://github.com/hangooksaram.png" width="150" height="150">|<img src="https://github.com/SSUHYUNKIM.png" width="150" height="150">|<img src="https://github.com/gomudayya.png" width="150" height="150">
