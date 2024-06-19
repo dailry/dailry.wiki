@@ -1,4 +1,4 @@
-# 다일리(ReadMe)
+# 다일리(dailry)
 
 ## 팀원 소개
 Frontend|Frontend|Backend|Backend
